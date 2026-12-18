@@ -1,0 +1,5 @@
+export const productsSelector = 'products'
+export const ordersSelector = 'orders'
+export const returnsSelector = 'returns'
+export const adsSelector = 'ads'
+export const inventorySelector = 'inventory'
